@@ -8,11 +8,18 @@ Upcoming **Intern Software Engineer** at *Honeywell Aerospace*
 - **Also:** Python, Rust, Kotlin, Swift, TypeScript
 - **Recognition:** IEEE Hacksagon '25 Winner, Finova SoftLaunch '25 Runner-up
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,zig,rust,python,kotlin,swift,ts&theme=dark&perline=8" height="42" alt="C, C++, Zig, Rust, Python, Kotlin, Swift, TypeScript" />
-</p>
-
 [ LinkedIn ](https://www.linkedin.com/in/ego1s1) • [ Email ](mailto:priyanshusharma1803@outlook.com)
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="36" alt="C" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zig/zig-original.svg" height="36" alt="Zig" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="36" alt="Rust" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="36" alt="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" height="36" alt="Kotlin" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" height="36" alt="Swift" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" />
+</p>
 
 ## Contributions
 <picture>

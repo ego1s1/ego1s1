@@ -40,23 +40,24 @@ jobs:
               s = open(path).read()
               # hide the bottom progress bar
               s = s.replace('.u{', '.u{display:none!important;', 1)
-              # shrink canvas to remove progress area, keep room for label
+              # shrink canvas to remove progress area
               m = re.search(r'viewBox="([^"]+)"', s)
               if not m:
                   continue
               parts = m.group(1).split()
               minx, miny, w, h = map(float, parts)
-              new_h = h - 32
+              new_h = h - 48
               parts[3] = str(new_h)
               s = s.replace(m.group(0), f'viewBox="{" ".join(parts)}"', 1)
               hm = re.search(r'(<svg[^>]*)\bheight="([\d.]+)"', s)
               if hm:
-                  s = s[:hm.start(2)] + str(float(hm.group(2)) - 32) + s[hm.end(2):]
-              x = minx + w / 2
-              y = miny + new_h - 6
+                  s = s[:hm.start(2)] + str(float(hm.group(2)) - 48) + s[hm.end(2):]
+              # contribution count label (top-left, above grid)
+              x = minx + 16
+              y = miny + 20
               label = (
-                  f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" '
-                  f'font-size="14" font-family="\'Segoe UI\',Ubuntu,sans-serif" '
+                  f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="start" '
+                  f'font-size="20" font-weight="600" font-family="\'Segoe UI\',Ubuntu,sans-serif" '
                   f'fill="#8b949e">{count} contributions in the last year</text>'
               )
               s = s.replace('</svg>', label + '</svg>', 1)
